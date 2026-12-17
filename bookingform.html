@@ -1,0 +1,92 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: aqua;">
+    <h2 style="text-align: center;"><u>Book Your Trip</u></h2>
+<form action="">
+    <fieldset>
+        <table>
+            <tr>
+                <td><label for="name"><b>
+                    Name:
+                </b></label></td>
+                <td><input type="text" placeholder="enter your full name" required></td>
+            </tr>
+            <tr>
+                <td><label for="mobile no"><b>Mobile No:</b></label></td>
+                <td><input type="tel" maxlength="10" required></td>
+            </tr>
+            <tr>
+                <td><label for="emailid"><b>E-mail Id:</b></label></td>
+                <td><input type="email" placeholder="abc@gmail.com" required></td>
+            </tr>
+            <tr>
+                <td><label for="password"><b>Password:</b></label></td>
+                <td><input type="password" minlength="6" maxlength="10" required></td>
+            </tr>
+            <tr>
+                <td><label for=""><b>No. of Travellers:</b></label></td>
+                <td><input type="number"></td>
+            </tr>
+            <tr>
+                <td><label for="date"><b>Date:</b></label></td>
+                <td><input type="date"></td>
+            </tr>
+            <tr>
+                <td><label for="Destination"><b>Choose Destination:</b></label></td>
+                <td>
+                    <select name="Destination" id="">
+                        <option value=""><b>Select your Destination</b></option>
+                        <option value="panhala">panhala fort</option>
+                        <option value="jyotiba">jyotiba</option>
+                        <option value="raigad">raigad fort</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="gender"><b>Select Gender</b></label></td>
+                <td>
+                    <input type="radio" name="gender" value="male">
+                    <label for="male">male</label>
+                    <input type="radio" name="gender" value="female">
+                    <label for="female">female</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="traveltype"><b>Travel type</b></label></td>
+                <td>
+                    <input type="checkbox" name="traveltype" value="adventure">
+                    <label for="adventure">adventure</label>
+                    <input type="checkbox" name="traveltype" value="cultural">
+                    <label for="cultural">cultural</label>
+                    <input type="checkbox" name="traveltype" value="business">
+                    <label for="business">business</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="Document"><b>Upload ID proof</b></label></td>
+                <td><input type="file"></td>
+            </tr>
+            <tr>
+                <td><label for="comments"><b>Additional Comments</b></label></td>
+                <td><textarea name="comments" id=""  rows="3" placeholder="any special request?"></textarea></td>
+            </tr>
+
+        </table>
+    </fieldset>
+</form>
+<br>
+<input type="submit"  value="Book"
+style="background-color: red; color: aliceblue; font-size: large;" >
+<input type="reset" value="Clear"
+style="background-color: red; color: aliceblue; font-size: large;">
+<marquee behavior="" direction="" style="background-color: blueviolet; color: aliceblue;">30% offer on diwali</marquee>
+
+
+
+</body>
+</html>
